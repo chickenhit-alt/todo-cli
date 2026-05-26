@@ -56,12 +56,18 @@ def remove_todo(todo_id):
     print(f"Removed todo #{todo_id}")
 
 
+def clear_todos():
+    save_todos([])
+    print("All todos cleared.")
+
+
 def print_help():
     print("Usage:")
     print("  python todo.py add <task>   - Add a new task")
     print("  python todo.py list         - List all tasks")
     print("  python todo.py done <id>    - Mark a task as done")
     print("  python todo.py remove <id>  - Remove a task")
+    print("  python todo.py clear        - Remove all tasks")
 
 
 def main():
@@ -88,6 +94,8 @@ def main():
             print("Usage: python todo.py remove <id>")
             return
         remove_todo(int(sys.argv[2]))
+    elif command == "clear":
+        clear_todos()
     else:
         print(f"Unknown command: {command}")
         print_help()
