@@ -9,6 +9,7 @@ python todo.py add <task>     # Add a new task
 python todo.py list           # List all tasks
 python todo.py done <id>      # Mark a task as done
 python todo.py remove <id>    # Remove a task
+python todo.py clear          # Remove all tasks
 ```
 
 ## Example

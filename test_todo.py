@@ -58,6 +58,13 @@ class TestTodo(unittest.TestCase):
         self.assertEqual(len(todos), 3)
         self.assertEqual(todos[2]["id"], 3)
 
+    def test_clear_todos(self):
+        todo.add_todo("Task A")
+        todo.add_todo("Task B")
+        todo.clear_todos()
+        todos = todo.load_todos()
+        self.assertEqual(todos, [])
+
 
 if __name__ == "__main__":
     unittest.main()
